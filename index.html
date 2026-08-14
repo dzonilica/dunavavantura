@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+<link rel="preload" as="image" href="noveslike/hero.jpg" fetchpriority="high" />
 </head>
 <body>
 
@@ -18,7 +19,7 @@
     <div class="nav__left">
       <a href="index.html" aria-current="page" data-i18n="nav.home">Početna</a>
       <a href="dozivljaj.html" data-i18n="nav.experience">Doživljaj</a>
-      <a href="ture.html" data-i18n="nav.pricing">Ture i cene</a>
+      <a href="ture.html" data-i18n="nav.pricing">Ture & cene</a>
       <a href="galerija.html" data-i18n="nav.gallery">Galerija</a>
       <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
     </div>
@@ -48,7 +49,7 @@
   <div class="mobile-menu__links">
     <a href="index.html" aria-current="page"><span>01</span> <span data-i18n="nav.home">Početna</span></a>
     <a href="dozivljaj.html"><span>02</span> <span data-i18n="nav.experience">Doživljaj</span></a>
-    <a href="ture.html"><span>03</span> <span data-i18n="nav.pricing">Ture i cene</span></a>
+    <a href="ture.html"><span>03</span> <span data-i18n="nav.pricing">Ture & cene</span></a>
     <a href="galerija.html"><span>04</span> <span data-i18n="nav.gallery">Galerija</span></a>
     <a href="kontakt.html"><span>05</span> <span data-i18n="nav.contact">Kontakt</span></a>
   </div>
@@ -70,10 +71,7 @@
 <!-- ============ HERO ============ -->
 <section class="hero">
   <div class="hero__video-wrap">
-    <video class="hero__video" autoplay muted loop playsinline poster="noveslike/770727445_1734827611001834_6230872593237594051_n.jpg">
-      <source src="jocika.mp4" type="video/mp4" />
-      <source src="herodunav (1).mp4" type="video/mp4" />
-    </video>
+    <img class="hero__video" src="noveslike/hero.jpg" alt="Dunav — pogled sa glisera" fetchpriority="high" decoding="async" />
   </div>
   <div class="hero__veil"></div>
 
@@ -118,7 +116,7 @@
 <section class="story">
   <div class="story__grid">
     <figure class="story__figure reveal">
-      <img src="noveslike/767585501_1712281940897047_8685885074052270448_n.jpg" alt="Dan na Dunavu sa Dunavantura" />
+      <img src="noveslike/766193506_2106614633618398_8821551369201051880_n.jpg" alt="Dan na Dunavu sa Dunavantura" />
       <figcaption data-i18n="story.tag">Naša priča</figcaption>
     </figure>
     <div class="story__text reveal">
@@ -152,6 +150,42 @@
         </li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- ============ MOMENTS STRIP ============ -->
+<section class="moments reveal" aria-label="Momenti sa Dunava">
+  <div class="moments__head">
+    <span class="section-eyebrow" data-i18n="moments.eyebrow">Momenti sa vode</span>
+    <h2>
+      <span data-i18n="moments.title_a">Kadrovi koji</span>
+      <em data-i18n="moments.title_em">ostaju</em>
+      <span data-i18n="moments.title_b">u priči.</span>
+    </h2>
+    <p data-i18n="moments.p">Delić dana koje smo delili sa gostima — od jutarnjeg polaska do zalaska iznad grada.</p>
+  </div>
+  <div class="moments__track">
+    <div class="moments__item"><img src="noveslike/766193506_2106614633618398_8821551369201051880_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item moments__item--tall"><img src="noveslike/767221919_4337740363204633_189001161473897734_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item"><img src="noveslike/768390556_4889496558042804_1058670712510502113_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item moments__item--wide"><img src="noveslike/772853020_2253045685458104_6299295368332311293_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item"><img src="noveslike/767242790_2588990044874636_2200278685744199717_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item moments__item--tall"><img src="noveslike/773290689_1177009708839174_4666257823624873299_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item"><img src="noveslike/770000435_1593816392144472_6723319064880753192_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item"><img src="noveslike/766674037_1050989697520373_2749416501327147871_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item moments__item--tall"><img src="noveslike/773338731_2297001967776566_5260862272666733685_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <div class="moments__item"><img src="noveslike/770584403_4559937374334658_102556962339926337_n.jpg" alt="Dunavantura moment" loading="lazy" /></div>
+    <!-- duplicate for seamless loop -->
+    <div class="moments__item" aria-hidden="true"><img src="noveslike/766193506_2106614633618398_8821551369201051880_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item moments__item--tall" aria-hidden="true"><img src="noveslike/767221919_4337740363204633_189001161473897734_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item" aria-hidden="true"><img src="noveslike/768390556_4889496558042804_1058670712510502113_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item moments__item--wide" aria-hidden="true"><img src="noveslike/772853020_2253045685458104_6299295368332311293_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item" aria-hidden="true"><img src="noveslike/767242790_2588990044874636_2200278685744199717_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item moments__item--tall" aria-hidden="true"><img src="noveslike/773290689_1177009708839174_4666257823624873299_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item" aria-hidden="true"><img src="noveslike/770000435_1593816392144472_6723319064880753192_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item" aria-hidden="true"><img src="noveslike/766674037_1050989697520373_2749416501327147871_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item moments__item--tall" aria-hidden="true"><img src="noveslike/773338731_2297001967776566_5260862272666733685_n.jpg" alt="" loading="lazy" /></div>
+    <div class="moments__item" aria-hidden="true"><img src="noveslike/770584403_4559937374334658_102556962339926337_n.jpg" alt="" loading="lazy" /></div>
   </div>
 </section>
 
@@ -229,7 +263,7 @@
 <!-- ============ SPLIT — ROUTES ============ -->
 <section class="split">
   <div class="split__left">
-    <img src="noveslike/767742891_2119508885655839_6427823610569540601_n.jpg" alt="Dunav u prirodi" />
+    <img src="noveslike/767362783_1777036406585985_917820466886709008_n.jpg" alt="Dunav u prirodi" />
   </div>
   <div class="split__right">
     <span class="section-eyebrow" data-i18n="routes.eyebrow">Predlozi ruta</span>
@@ -369,7 +403,7 @@
         <h5 data-i18n="footer.site">Sajt</h5>
         <a href="index.html" data-i18n="nav.home">Početna</a>
         <a href="dozivljaj.html" data-i18n="nav.experience">Doživljaj</a>
-        <a href="ture.html" data-i18n="nav.pricing">Ture i cene</a>
+        <a href="ture.html" data-i18n="nav.pricing">Ture & cene</a>
         <a href="galerija.html" data-i18n="nav.gallery">Galerija</a>
         <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
       </div>
