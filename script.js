@@ -7,7 +7,7 @@ const I18N = {
   sr: {
     "nav.home": "Početna",
     "nav.experience": "Doživljaj",
-    "nav.pricing": "Ture i cene",
+    "nav.pricing": "Ture & cene",
     "nav.gallery": "Galerija",
     "nav.contact": "Kontakt",
     "cta.reserve": "Rezerviši",
@@ -234,6 +234,20 @@ const I18N = {
     "notice.group.t": "Grupa od 10 osoba? Ide drugi gliser.",
     "notice.group.p": "Za društvo od <strong>10 ljudi</strong> obezbeđujemo drugo plovilo koje plovi zajedno sa prvim. Cena iz cenovnika se u tom slučaju <strong>duplira</strong>. Idealno za momačko, devojačko ili firmsku proslavu.",
 
+    /* PLEDGE — Bez iznenađenja */
+    "pledge.eyebrow": "Pre rezervacije",
+    "pledge.title": "Bez iznenađenja.",
+    "pledge.sub": "Cena važi za celo plovilo.",
+    "pledge.cta": "Proverite termin",
+    "pledge.i1.t": "Do 5 gostiju",
+    "pledge.i1.d": "Plovilo je samo za vaše društvo.",
+    "pledge.i2.t": "Svaki naredni sat +80 €",
+    "pledge.i2.d": "Započeti sat računa se ceo.",
+    "pledge.i3.t": "Do 10 gostiju",
+    "pledge.i3.d": "Za veće društvo organizujemo dva plovila.",
+    "pledge.i4.t": "Cena pre potvrde",
+    "pledge.i4.d": "Tačan iznos znate kada dogovorimo rutu.",
+
     /* BEFORE BOOKING info */
     "info.eyebrow": "Pre rezervacije",
     "info.title_a": "Bitno da",
@@ -417,7 +431,28 @@ const I18N = {
     "priceCta.title_a": "Rezerviši svoj",
     "priceCta.title_em": "termin",
     "priceCta.title_b": "danas.",
-    "priceCta.p": "Piši ili pozovi — odgovaramo obično u toku nekoliko sati."
+    "priceCta.p": "Piši ili pozovi — odgovaramo obično u toku nekoliko sati.",
+
+    /* Moments strip (index) */
+    "moments.eyebrow": "Momenti sa vode",
+    "moments.title_a": "Kadrovi koji",
+    "moments.title_em": "ostaju",
+    "moments.title_b": "u priči.",
+    "moments.p": "Delić dana koje smo delili sa gostima — od jutarnjeg polaska do zalaska iznad grada.",
+
+    /* Photo band (dozivljaj) */
+    "band.eyebrow": "Detalji dana",
+    "band.title_a": "Male stvari",
+    "band.title_em": "koje pamtiš",
+    "band.title_b": "najduže.",
+    "band.p": "Sunce na koži, muzika u leru, jedna dobra fotka i grad koji plovi pored tebe.",
+
+    /* Photo band (ture) */
+    "tband.eyebrow": "Iz naših vožnji",
+    "tband.title_a": "Kadrovi",
+    "tband.title_em": "iz sezone",
+    "tband.title_b": "koja traje.",
+    "tband.p": "Nekoliko brzih kadrova sa naših termina — od jutra u marini do večernjih povrataka."
   },
 
   en: {
@@ -635,6 +670,19 @@ const I18N = {
     "notice.group.t": "Party of 10? A second boat joins.",
     "notice.group.p": "For a group of <strong>10 people</strong> we bring a second boat sailing alongside the first. The price from the list <strong>doubles</strong> in that case. Perfect for a bachelor, bachelorette or company celebration.",
 
+    "pledge.eyebrow": "Before booking",
+    "pledge.title": "No surprises.",
+    "pledge.sub": "The price covers the whole boat.",
+    "pledge.cta": "Check availability",
+    "pledge.i1.t": "Up to 5 guests",
+    "pledge.i1.d": "The boat is just for your group.",
+    "pledge.i2.t": "Each extra hour +80 €",
+    "pledge.i2.d": "Any started hour counts in full.",
+    "pledge.i3.t": "Up to 10 guests",
+    "pledge.i3.d": "For larger groups we bring a second boat.",
+    "pledge.i4.t": "Price before you confirm",
+    "pledge.i4.d": "You'll know the exact amount once we agree on the route.",
+
     "info.eyebrow": "Before booking",
     "info.title_a": "Good to",
     "info.title_em": "know",
@@ -812,7 +860,28 @@ const I18N = {
     "priceCta.title_a": "Book your",
     "priceCta.title_em": "slot",
     "priceCta.title_b": "today.",
-    "priceCta.p": "Write or call — we usually reply within a few hours."
+    "priceCta.p": "Write or call — we usually reply within a few hours.",
+
+    /* Moments strip (index) */
+    "moments.eyebrow": "Moments on the water",
+    "moments.title_a": "Frames that",
+    "moments.title_em": "stay",
+    "moments.title_b": "in the story.",
+    "moments.p": "A slice of the days we've shared with guests — from morning launch to sunset above the city.",
+
+    /* Photo band (dozivljaj) */
+    "band.eyebrow": "Little details",
+    "band.title_a": "Small things",
+    "band.title_em": "you remember",
+    "band.title_b": "the longest.",
+    "band.p": "Sun on your skin, music in neutral, one great photo and the city sailing past you.",
+
+    /* Photo band (ture) */
+    "tband.eyebrow": "From our rides",
+    "tband.title_a": "Frames",
+    "tband.title_em": "from a season",
+    "tband.title_b": "still running.",
+    "tband.p": "A few quick shots from our recent bookings — from mornings in the marina to evening returns."
   }
 };
 
@@ -958,6 +1027,29 @@ function applyLang(lang) {
     });
   }
 
+  /* Mobile: promote lazy → eager for near-top / mini-gallery images */
+  if (window.matchMedia('(max-width: 768px)').matches) {
+    const eagerSel = [
+      '.moments__item img',
+      '.photo-band__grid img',
+      '.marina-trio__grid img',
+      '.tour__media img',
+      '.tour-row__media img',
+      '.split__left img',
+      '.voucher__image img',
+      '.contact__card img',
+      '.page-hero__bg img',
+      '.story__figure img'
+    ].join(',');
+    $$(eagerSel).forEach(img => { img.loading = 'eager'; img.decoding = 'async'; img.fetchPriority = 'high'; });
+    // First 8 gallery items — load ranije da ne trepere na skrolovanju
+    $$('.gallery__item img').slice(0, 8).forEach(img => { img.loading = 'eager'; img.decoding = 'async'; });
+    $$('img').forEach(img => { if (!img.decoding) img.decoding = 'async'; });
+  }
+
+  /* Lightbox — otvara se klikom na galerije, moments strip i photo-band */
+  initLightbox();
+
   /* =====================================================
      Booking form: gift toggle, summary, submit
      ===================================================== */
@@ -1092,4 +1184,124 @@ function handleBooking(ev) {
 
   window.open(`https://wa.me/381607377477?text=${text}`, '_blank');
   return false;
+}
+
+/* =====================================================
+   Lightbox — otvara sve galerije klikom na sličicu
+   ===================================================== */
+function initLightbox() {
+  const sectionSelectors = [
+    '.gallery__grid',
+    '.moments__track',
+    '.photo-band__grid',
+    '.marina-trio__grid'
+  ];
+  const itemSelectors = {
+    '.gallery__grid': '.gallery__item',
+    '.moments__track': '.moments__item:not([aria-hidden="true"])',
+    '.photo-band__grid': ':scope > *',
+    '.marina-trio__grid': ':scope > *'
+  };
+
+  const groups = [];
+  sectionSelectors.forEach(secSel => {
+    document.querySelectorAll(secSel).forEach(sec => {
+      const itemSel = itemSelectors[secSel];
+      const rawEls = Array.from(sec.querySelectorAll(itemSel));
+      const list = rawEls.map(el => {
+        const img = el.querySelector('img');
+        const video = el.querySelector('video');
+        const src = img?.currentSrc || img?.src || video?.poster;
+        if (!src) return null;
+        return { el, src, alt: img?.alt || 'Dunavantura' };
+      }).filter(Boolean);
+      if (list.length) groups.push(list);
+    });
+  });
+  if (!groups.length) return;
+
+  const lb = document.createElement('div');
+  lb.className = 'lightbox';
+  lb.setAttribute('aria-hidden', 'true');
+  lb.setAttribute('role', 'dialog');
+  lb.setAttribute('aria-modal', 'true');
+  lb.innerHTML = `
+    <button class="lightbox__close" type="button" aria-label="Zatvori">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Prethodna">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Sledeća">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <figure class="lightbox__stage">
+      <img class="lightbox__img" alt="" />
+      <figcaption class="lightbox__counter"></figcaption>
+    </figure>
+  `;
+  document.body.appendChild(lb);
+
+  const imgEl = lb.querySelector('.lightbox__img');
+  const counterEl = lb.querySelector('.lightbox__counter');
+  let currentList = groups[0];
+  let idx = 0;
+
+  function show() {
+    const it = currentList[idx];
+    imgEl.src = it.src;
+    imgEl.alt = it.alt;
+    counterEl.textContent = `${idx + 1} / ${currentList.length}`;
+  }
+  function open(list, i) {
+    currentList = list; idx = i;
+    show();
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-open');
+  }
+  function close() {
+    lb.classList.remove('is-open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-open');
+  }
+  const next = () => { idx = (idx + 1) % currentList.length; show(); };
+  const prev = () => { idx = (idx - 1 + currentList.length) % currentList.length; show(); };
+
+  groups.forEach(list => {
+    list.forEach((it, i) => {
+      it.el.addEventListener('click', (e) => {
+        if (e.target.closest('a, button')) return;
+        e.preventDefault();
+        open(list, i);
+      });
+    });
+  });
+
+  lb.querySelector('.lightbox__close').addEventListener('click', close);
+  lb.querySelector('.lightbox__nav--next').addEventListener('click', (e) => { e.stopPropagation(); next(); });
+  lb.querySelector('.lightbox__nav--prev').addEventListener('click', (e) => { e.stopPropagation(); prev(); });
+  lb.addEventListener('click', (e) => {
+    if (e.target === lb || e.target.classList.contains('lightbox__stage') || e.target.classList.contains('lightbox__counter')) close();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'ArrowLeft') prev();
+  });
+
+  /* Touch swipe */
+  let tx = 0, ty = 0;
+  lb.addEventListener('touchstart', (e) => {
+    tx = e.changedTouches[0].screenX;
+    ty = e.changedTouches[0].screenY;
+  }, { passive: true });
+  lb.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].screenX - tx;
+    const dy = e.changedTouches[0].screenY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+      dx > 0 ? prev() : next();
+    }
+  });
 }
