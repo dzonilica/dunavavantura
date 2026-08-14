@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dunavantura — Privatne vožnje gliserom po Dunavu</title>
+<meta name="description" content="Privatne vožnje gliserom po Dunavu iz Marine Višnjica. Do 5 osoba. Zalazak sunca, plaže, Beograd na vodi — dan koji se pamti." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <a href="index.html" aria-current="page" data-i18n="nav.home">Početna</a>
+      <a href="dozivljaj.html" data-i18n="nav.experience">Doživljaj</a>
+      <a href="ture.html" data-i18n="nav.pricing">Ture i cene</a>
+      <a href="galerija.html" data-i18n="nav.gallery">Galerija</a>
+      <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+    </div>
+    <a href="index.html" class="nav__logo" aria-label="Dunavantura">
+      <span class="nav__logo-line">DUNAVANTURA</span>
+      <span class="nav__logo-num">EST · 88</span>
+    </a>
+    <div class="nav__right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="sr" class="active">SR</button>
+        <span class="sep"></span>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="kontakt.html" class="nav__cta" data-i18n="cta.reserve">Rezerviši</a>
+      <a href="https://www.instagram.com/dun.avantura88/" class="nav__ig" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Meni" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ MOBILE MENU ============ -->
+<aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-menu__links">
+    <a href="index.html" aria-current="page"><span>01</span> <span data-i18n="nav.home">Početna</span></a>
+    <a href="dozivljaj.html"><span>02</span> <span data-i18n="nav.experience">Doživljaj</span></a>
+    <a href="ture.html"><span>03</span> <span data-i18n="nav.pricing">Ture i cene</span></a>
+    <a href="galerija.html"><span>04</span> <span data-i18n="nav.gallery">Galerija</span></a>
+    <a href="kontakt.html"><span>05</span> <span data-i18n="nav.contact">Kontakt</span></a>
+  </div>
+  <div class="mobile-menu__foot">
+    <a href="kontakt.html" class="btn btn--dark"><span data-i18n="cta.reserve_now">Rezerviši termin</span> →</a>
+    <div class="mobile-menu__contact">
+      <span data-i18n="footer.marina">Marina Višnjica, Beograd</span>
+      <a href="tel:+381607377477">060 7377 477</a>
+      <a href="https://www.instagram.com/dun.avantura88/" target="_blank" rel="noopener">@dun.avantura88</a>
+    </div>
+    <div class="mobile-menu__socials">
+      <a href="https://www.instagram.com/dun.avantura88/" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </div>
+</aside>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__video-wrap">
+    <video class="hero__video" autoplay muted loop playsinline poster="noveslike/770727445_1734827611001834_6230872593237594051_n.jpg">
+      <source src="jocika.mp4" type="video/mp4" />
+      <source src="herodunav (1).mp4" type="video/mp4" />
+    </video>
+  </div>
+  <div class="hero__veil"></div>
+
+  <div class="hero__frame">
+    <span class="hero__eyebrow" data-i18n="hero.eyebrow">Privatne vožnje gliserom · Beograd</span>
+    <h1 class="hero__title">
+      <span data-i18n="hero.title_a">Dunav kao nikada</span> <span data-i18n="hero.title_b">do sada.</span> <em data-i18n="hero.title_em">Tvoj privatan</em> <span data-i18n="hero.title_c">dan na vodi.</span>
+    </h1>
+    <p class="hero__lead" data-i18n="hero.lead">
+      Isplovi iz Marine Višnjica sa svojim skiperom, prijateljima i porodicom.
+      Bez gužve, bez rasporeda — samo reka, vetar u kosi i uspomene koje pamtiš zauvek.
+    </p>
+
+    <div class="hero__actions">
+      <a href="kontakt.html" class="btn btn--dark" data-i18n="cta.reserve_now">Rezerviši termin</a>
+      <a href="dozivljaj.html" class="btn btn--ghost" data-i18n="cta.discover">Otkrij doživljaj</a>
+    </div>
+
+    <div class="hero__meta">
+      <div>
+        <span class="hero__meta-num" data-i18n="hero.meta.start_v">Marina Višnjica</span>
+        <span class="hero__meta-lbl" data-i18n="hero.meta.start">Polazak</span>
+      </div>
+      <div>
+        <span class="hero__meta-num" data-i18n="hero.meta.cap_v">Do 5 osoba</span>
+        <span class="hero__meta-lbl" data-i18n="hero.meta.cap">Kapacitet</span>
+      </div>
+      <div>
+        <span class="hero__meta-num" data-i18n="hero.meta.from_v">120 € / 1.5h</span>
+        <span class="hero__meta-lbl" data-i18n="hero.meta.from">Od</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll">
+    <span data-i18n="hero.scroll">Skroluj</span>
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="story">
+  <div class="story__grid">
+    <figure class="story__figure reveal">
+      <img src="noveslike/767585501_1712281940897047_8685885074052270448_n.jpg" alt="Dan na Dunavu sa Dunavantura" />
+      <figcaption data-i18n="story.tag">Naša priča</figcaption>
+    </figure>
+    <div class="story__text reveal">
+      <span class="section-eyebrow" data-i18n="story.eyebrow">Dunavantura</span>
+      <h2 class="section-title">
+        <span data-i18n="story.title_a">Reka koju svi znamo —</span>
+        <em data-i18n="story.title_em">doživljaj koji nisi ni sanjao.</em>
+      </h2>
+      <p data-i18n="story.p1">
+        Rođeni smo pored Dunava i on nam je odavno više od reke. Zato ne pravimo turističke ture —
+        pravimo dane koji ostaju u priči. Ti biraš ritam: adrenalin, mir uz obalu, ili čašu vina
+        dok Beograd polako pali svetla iza tebe.
+      </p>
+      <p data-i18n="story.p2">
+        Naši gliseri, iskusni skiperi i ekipa koja poznaje svaki rukavac Dunava — sve što ti treba
+        je da se pojaviš u Marini Višnjica sa dobrim raspoloženjem. Ostalo je na nama.
+      </p>
+
+      <ul class="story__badges">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <span><span data-i18n="story.stat1_l">zadovoljnih gostiju</span> · 500+</span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>5 <span data-i18n="story.stat2_l">omiljenih ruta</span></span>
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V4s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+          <span>2 <span data-i18n="story.stat3_l">plovila za veće grupe</span></span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOURS ============ -->
+<section class="tours">
+  <div class="section-head reveal">
+    <span class="section-eyebrow center" data-i18n="exp.eyebrow">Ture &amp; paketi</span>
+    <h2 class="section-title center">
+      <span data-i18n="exp.title_a">Svaki izlazak je</span>
+      <em data-i18n="exp.title_em">tvoja priča.</em>
+    </h2>
+    <p class="section-sub" data-i18n="exp.title_p">Od jednog sata adrenalina do celog dana sa plažom i piknikom — prilagodimo ti sve.</p>
+  </div>
+
+  <div class="tours__grid">
+    <article class="tour reveal">
+      <div class="tour__media">
+        <img src="noveslike/767000706_2056444878575937_4695925160689130912_n.jpg" alt="Privatna vožnja" />
+        <span class="tour__badge" data-i18n="card.from">od 120 €</span>
+      </div>
+      <div class="tour__body">
+        <span class="tour__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V4s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+        </span>
+        <h3 data-i18n="card1.title">Privatna vožnja</h3>
+        <span class="tour__meta" data-i18n="tour1.meta1">1.5 h</span>
+        <p data-i18n="card1.desc">Sat i po adrenalina i najlepših pogleda na Beograd sa vode. Idealno za brzo, ali nezaboravno iskustvo.</p>
+        <div class="tour__price">
+          <span class="price" data-i18n="card.from">od 120 €</span>
+          <span class="price-sub" data-i18n="tours.price_note">cena po vožnji</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tour tour--feature reveal">
+      <div class="tour__media">
+        <img src="noveslike/767585490_1788262732528332_7641500500146109919_n.jpg" alt="Zalazak sunca uz čašu vina" />
+        <span class="tour__badge" data-i18n="card2.badge">Popularno</span>
+      </div>
+      <div class="tour__body">
+        <span class="tour__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+        </span>
+        <h3 data-i18n="card2.title">Zalazak sunca</h3>
+        <span class="tour__meta">2 h · 3 h</span>
+        <p data-i18n="card2.desc">Vožnja, druženje i čaša vina uz zalazak sunca. Trenutak za dvoje ili malu ekipu, tempo za pamćenje.</p>
+        <div class="tour__price">
+          <span class="price">160 – 270 €</span>
+          <span class="price-sub" data-i18n="tours.price_note">cena po vožnji</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tour reveal">
+      <div class="tour__media">
+        <img src="noveslike/770354218_1043450225252659_1108711630694205641_n.jpg" alt="Dan na Dunavu sa plažom" />
+        <span class="tour__badge" data-i18n="card.day_range">240 – 350 €</span>
+      </div>
+      <div class="tour__body">
+        <span class="tour__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <h3 data-i18n="card3.title">Dan na Dunavu</h3>
+        <span class="tour__meta">3 h · 4 h</span>
+        <p data-i18n="card3.desc">Do 4 sata na vodi sa pauzom na plaži Male vode ili Bela stena. Kupanje, ručak, muzika — tvoj privatan letnji dan.</p>
+        <div class="tour__price">
+          <span class="price" data-i18n="card.day_range">240 – 350 €</span>
+          <span class="price-sub" data-i18n="tours.price_note">cena po vožnji</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ SPLIT — ROUTES ============ -->
+<section class="split">
+  <div class="split__left">
+    <img src="noveslike/767742891_2119508885655839_6427823610569540601_n.jpg" alt="Dunav u prirodi" />
+  </div>
+  <div class="split__right">
+    <span class="section-eyebrow" data-i18n="routes.eyebrow">Predlozi ruta</span>
+    <h2 class="section-title">
+      <span data-i18n="routes.title_a">Beograd sa</span>
+      <em data-i18n="routes.title_em">vode</em>
+      <span data-i18n="routes.title_b">je drugi grad.</span>
+    </h2>
+    <p style="color: var(--ink-soft); max-width: 46ch;" data-i18n="routes.p">
+      Bilo da želiš da vidiš prestonicu sa Dunava, da pobegneš u prirodu Male vode i Bele stene,
+      ili da izađeš izvan grada — evo naših omiljenih ruta.
+    </p>
+
+    <ul class="routes">
+      <li>
+        <span class="routes__num">01</span>
+        <div>
+          <h4 data-i18n="route1.name">Višnjica i okolina</h4>
+          <p><span data-i18n="route1.dur">1.5h — 2h</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="routes__num">02</span>
+        <div>
+          <h4 data-i18n="route2.name">Male vode &amp; Pančevo</h4>
+          <p><span data-i18n="route2.dur">3h — 4h</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="routes__num">03</span>
+        <div>
+          <h4 data-i18n="route3.name">Beograd na vodi</h4>
+          <p><span data-i18n="route3.dur">2h — 3h</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="routes__num">04</span>
+        <div>
+          <h4 data-i18n="route4.name">Zemunski kej</h4>
+          <p><span data-i18n="route4.dur">2h — 4h</span></p>
+        </div>
+      </li>
+      <li>
+        <span class="routes__num">05</span>
+        <div>
+          <h4 data-i18n="route5.name">Bela stena — plaža</h4>
+          <p><span data-i18n="route5.dur">Ceo dan</span></p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ FEATURES / WHY US ============ -->
+<section class="features">
+  <div class="feature reveal">
+    <span class="feature__ic">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2a4 4 0 0 0-4 4v4h8V6a4 4 0 0 0-4-4z"/><path d="M4 10h16v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10z"/></svg>
+    </span>
+    <h4 data-i18n="why1.t">Privatno, samo za tebe</h4>
+    <p data-i18n="why1.d">Nema stranaca u čamcu, nema fiksnog rasporeda. Ti biraš ritam, mesta i pauze.</p>
+  </div>
+  <div class="feature reveal">
+    <span class="feature__ic">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V4s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+    </span>
+    <h4 data-i18n="why2.t">Iskusni skiperi</h4>
+    <p data-i18n="why2.d">Svaki metar Dunava nam je poznat. Bezbednost i mirna vožnja su podrazumevani.</p>
+  </div>
+  <div class="feature reveal">
+    <span class="feature__ic">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><polygon points="3,6 9,3 15,6 21,3 21,18 15,21 9,18 3,21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+    </span>
+    <h4 data-i18n="why3.t">Fleksibilne rute</h4>
+    <p data-i18n="why3.d">Beograd sa vode, Zemun, plaže, mirni rukavci — mi predlažemo, ti biraš.</p>
+  </div>
+  <div class="feature reveal">
+    <span class="feature__ic">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    </span>
+    <h4 data-i18n="why4.t">Za grupe do 10</h4>
+    <p data-i18n="why4.d">Do 5 osoba po plovilu, a za veće ekipe organizujemo dva čamca koja plove zajedno.</p>
+  </div>
+</section>
+
+<!-- ============ VOUCHER ============ -->
+<section class="voucher">
+  <div class="voucher__panel reveal">
+    <span class="section-eyebrow" data-i18n="voucher.eyebrow">Poklon vaučer</span>
+    <h2 class="section-title">
+      <span data-i18n="voucher.title_a">Pokloni</span>
+      <em data-i18n="voucher.title_em">dan na Dunavu.</em>
+    </h2>
+    <p data-i18n="voucher.p">
+      Za rođendane, godišnjice, momačko ili iznenađenje za nekog posebnog —
+      vaučer je dostupan odmah i može se iskoristiti kroz celu sezonu. Svaka tura može se naručiti kao poklon vaučer.
+    </p>
+    <a href="kontakt.html?poklon=1" class="btn btn--dark" data-i18n="cta.order_voucher">Naruči vaučer</a>
+  </div>
+  <div class="voucher__image reveal">
+    <img src="noveslike/771615982_1060056483181196_8725464436285287609_n.jpg" alt="Poklon vaučer za dan na Dunavu" />
+  </div>
+</section>
+
+<!-- ============ QUOTE / TESTIMONIAL ============ -->
+<section class="quote">
+  <svg class="quote__mark" width="48" height="36" viewBox="0 0 48 36" fill="currentColor" aria-hidden="true">
+    <path d="M0 36V22C0 12 6 4 18 0l3 6c-7 3-11 8-12 14h9v16H0zm27 0V22c0-10 6-18 18-22l3 6c-7 3-11 8-12 14h9v16H27z"/>
+  </svg>
+  <blockquote data-i18n="test1.q">„Iznenađenje za rođendan koje mi je muž smislio — najbolji poklon ikada. Zalazak sunca na Dunavu, čaša vina i mir.”</blockquote>
+  <cite data-i18n="test1.c">— Marija, Beograd</cite>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <h2>
+    <span data-i18n="final.title_a">Rezerviši</span>
+    <em data-i18n="final.title_em">svoj dan</em>
+    <span data-i18n="final.title_b">na Dunavu.</span>
+  </h2>
+  <p data-i18n="final.p">Piši nam na Instagram ili nas pozovi — odgovor obično stiže u roku od par sati.</p>
+  <div class="cta-band__actions">
+    <a href="tel:+381607377477" class="btn btn--dark" data-i18n="cta.call">Pozovi 060 7377 477</a>
+    <a href="kontakt.html" class="btn btn--ghost" data-i18n="cta.contact_form">Kontakt forma</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <span class="foot__brand-name">DUNAVANTURA</span>
+      <p data-i18n="footer.about">Privatne vožnje gliserom po Dunavu iz Marine Višnjica. Dan koji se pamti — počinje na vodi.</p>
+    </div>
+    <div class="foot__cols">
+      <div>
+        <h5 data-i18n="footer.site">Sajt</h5>
+        <a href="index.html" data-i18n="nav.home">Početna</a>
+        <a href="dozivljaj.html" data-i18n="nav.experience">Doživljaj</a>
+        <a href="ture.html" data-i18n="nav.pricing">Ture i cene</a>
+        <a href="galerija.html" data-i18n="nav.gallery">Galerija</a>
+        <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+      </div>
+      <div>
+        <h5 data-i18n="footer.contact">Kontakt</h5>
+        <a href="tel:+381607377477">060 7377 477</a>
+        <a href="https://www.instagram.com/dun.avantura88/" target="_blank" rel="noopener">@dun.avantura88</a>
+        <span data-i18n="footer.marina">Marina Višnjica, Beograd</span>
+        <a href="https://wa.me/381607377477" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot__bottom">
+    <span>© <span id="year"></span> Dunavantura. <span data-i18n="footer.rights">Sva prava zadržana.</span></span>
+    <span data-i18n="footer.made">Napravljeno sa ljubavlju prema Dunavu.</span>
+  </div>
+</footer>
+
+<script defer src="script.js"></script>
+</body>
+</html>

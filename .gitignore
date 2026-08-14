@@ -1,0 +1,17 @@
+# Local diagnostic screenshots & test scripts
+_check_*.png
+_scroll_test.mjs
+_ture_*.png
+_ture_*.mjs
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Claude Code local memory
+.claude/
