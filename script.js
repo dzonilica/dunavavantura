@@ -74,7 +74,7 @@ const I18N = {
 
     "card1.title": "Privatna vožnja",
     "card1.desc": "Sat i po adrenalina i najlepših pogleda na Beograd sa vode. Idealno za brzo, ali nezaboravno iskustvo.",
-    "card2.title": "Zalazak sunca",
+    "card2.title": "Avantura rekom",
     "card2.badge": "Popularno",
     "card2.desc": "Vožnja, druženje i čaša vina uz zalazak sunca. Trenutak za dvoje ili malu ekipu, tempo za pamćenje.",
     "card3.title": "Dan na Dunavu",
@@ -516,7 +516,7 @@ const I18N = {
 
     "card1.title": "Private ride",
     "card1.desc": "Ninety minutes of adrenaline and the best views of Belgrade from the water. A quick but unforgettable first taste.",
-    "card2.title": "Sunset ride",
+    "card2.title": "River adventure",
     "card2.badge": "Popular",
     "card2.desc": "A ride, some hangout time and a glass of wine at sunset. For two or a small crew — a moment that lingers.",
     "card3.title": "Day on the Danube",
