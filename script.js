@@ -153,7 +153,6 @@ const I18N = {
     "footer.hours2": "Rezervacije 5–7 dana ranije",
     "footer.hours3": "Otkazivanje bez naknade zbog vremena",
     "footer.rights": "Sva prava zadržana.",
-    "footer.made": "Napravljeno sa ljubavlju prema Dunavu.",
     "footer.marina": "Marina Višnjica, Beograd",
 
     /* SUBHERO — ture i cene */
@@ -400,12 +399,8 @@ const I18N = {
     "faq1.a": "Preporučujemo 5–7 dana ranije, posebno vikendom i tokom sezone. Ali probaj uvek — često imamo slobodan termin i u istom danu.",
     "faq2.q": "Gde je tačno polazak?",
     "faq2.a": "Marina Višnjica, Beograd. Preciznu lokaciju i vezove šaljemo pinom na Google Maps kad potvrdimo termin.",
-    "faq3.q": "Šta ako vreme ne bude dobro?",
-    "faq3.a": "Ako je vožnja nemoguća zbog nevremena — pomeramo termin bez naknade. Bezbednost i doživljaj su nam prioritet.",
-    "faq4.q": "Da li mogu sam da vozim?",
-    "faq4.a": "Ne. Uvek je uz vas iskusni skiper — što znači da vi samo uživate, a on brine o vožnji, ruti i sigurnosti.",
     "faq5.q": "Mogu li da donesem hranu i piće?",
-    "faq5.a": "Naravno. Većina gostiju donese svoje — mi obezbedimo led i frižider. Za posebne prilike možemo i mi da organizujemo catering.",
+    "faq5.a": "Možete.",
     "faq6.q": "Da li ima popusta za duže ture?",
     "faq6.a": "Da — cena po satu opada kako termin raste. Kompletan pregled vidi na stranici Ture i cene.",
 
@@ -594,7 +589,6 @@ const I18N = {
     "footer.hours2": "Bookings 5–7 days in advance",
     "footer.hours3": "Free cancellation for bad weather",
     "footer.rights": "All rights reserved.",
-    "footer.made": "Made with love for the Danube.",
     "footer.marina": "Marina Višnjica, Belgrade",
 
     "priceHero.crumb": "Tours & prices",
@@ -831,12 +825,8 @@ const I18N = {
     "faq1.a": "We recommend 5–7 days ahead, especially on weekends and in season. But always try — we often have same-day openings.",
     "faq2.q": "Where exactly is the departure point?",
     "faq2.a": "Marina Višnjica, Belgrade. We send the precise location and mooring as a Google Maps pin once we confirm your slot.",
-    "faq3.q": "What if the weather is bad?",
-    "faq3.a": "If it's unsafe to sail — we reschedule at no cost. Safety and the experience come first.",
-    "faq4.q": "Can I drive the boat myself?",
-    "faq4.a": "No. An experienced skipper is always on board — so you just enjoy while they handle the ride, route and safety.",
     "faq5.q": "Can I bring food and drinks?",
-    "faq5.a": "Absolutely. Most guests bring their own — we provide ice and a fridge. For special occasions we can also arrange catering.",
+    "faq5.a": "Yes, you can.",
     "faq6.q": "Are there discounts for longer tours?",
     "faq6.a": "Yes — the per-hour price drops as the tour grows. See the full list on the Tours & prices page.",
 
