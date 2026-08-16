@@ -219,6 +219,19 @@ input, textarea, select { font: inherit; color: inherit; }
   margin-top: 4px;
   opacity: 0.85;
   font-family: var(--sans);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--gold);
+}
+.nav__logo-num::before,
+.nav__logo-num::after {
+  content: '';
+  width: 18px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.65;
 }
 
 .nav__right {
@@ -1637,6 +1650,102 @@ body.menu-open .mobile-menu > *:nth-child(3) { transition-delay: .44s; }
   .contact-tile__arrow { justify-content: flex-end; }
 }
 
+/* ============ PRESS / MEDIA ============ */
+
+.press {
+  padding: clamp(60px, 9vw, 110px) var(--gutter);
+  max-width: var(--container);
+  margin: 0 auto;
+}
+.press__feature {
+  margin: 0 auto clamp(40px, 6vw, 70px);
+  max-width: 960px;
+  background: var(--paper);
+  border: 1px solid var(--hair);
+  padding: clamp(16px, 2.4vw, 28px);
+  box-shadow: 0 40px 80px -50px rgba(28, 42, 46, 0.45);
+}
+.press__feature img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.press__feature figcaption {
+  margin-top: 18px;
+  text-align: center;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15px;
+  color: var(--ink-soft);
+  letter-spacing: 0.01em;
+}
+.press__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.press__item a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 24px;
+  background: var(--paper);
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+  transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+  height: 100%;
+}
+.press__item a:hover {
+  border-color: var(--ink);
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px -28px rgba(28, 42, 46, 0.35);
+}
+.press__num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--gold);
+  line-height: 1;
+}
+.press__body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.press__source {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+}
+.press__body h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.press__year {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--ink-mute);
+  letter-spacing: 0.06em;
+}
+.press__arrow {
+  color: var(--ink-mute);
+  transition: transform .3s ease, color .3s ease;
+}
+.press__item a:hover .press__arrow {
+  color: var(--ink);
+  transform: translate(4px, -4px);
+}
+@media (max-width: 900px) {
+  .press__grid { grid-template-columns: 1fr; gap: 12px; }
+  .press__item a { padding: 20px; gap: 16px; }
+  .press__body h4 { font-size: 18px; }
+}
+
 /* CTA band */
 .cta-band {
   background: var(--ink);
@@ -1685,6 +1794,29 @@ body.menu-open .mobile-menu > *:nth-child(3) { transition-delay: .44s; }
   margin-bottom: 18px;
 }
 .foot__brand p { font-size: 14px; line-height: 1.7; max-width: 40ch; }
+.foot__socials {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.foot__socials a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(246,241,232,0.22);
+  border-radius: 999px;
+  color: rgba(246,241,232,0.78);
+  transition: color .3s ease, border-color .3s ease, background-color .3s ease, transform .3s ease;
+}
+.foot__socials a:hover {
+  color: var(--ink);
+  background: var(--ivory);
+  border-color: var(--ivory);
+  transform: translateY(-2px);
+}
 .foot__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .foot__cols h5 {
   font-family: var(--sans);
@@ -1805,7 +1937,8 @@ body.menu-open .mobile-menu > *:nth-child(3) { transition-delay: .44s; }
 @media (max-width: 480px) {
   :root { --gutter: 18px; }
   .nav__logo-line { font-size: 13px; letter-spacing: 0.26em; padding-left: 0.26em; }
-  .nav__logo-num { font-size: 8px; margin-top: 3px; }
+  .nav__logo-num { font-size: 8px; margin-top: 3px; gap: 8px; }
+  .nav__logo-num::before, .nav__logo-num::after { width: 12px; }
   .nav { padding: 10px var(--gutter); }
   .nav.is-scrolled { padding: 8px var(--gutter); }
   .nav__right { gap: 12px; }
