@@ -3,12 +3,61 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Galerija — Dunavantura</title>
-<meta name="description" content="Fotografije i snimci sa Dunava — plaže, zalasci sunca, ekipe, momenti sa Dunavantura." />
+<meta name="theme-color" content="#0f1a24" />
+
+<title>Galerija — Dunav sa vode | Dunavantura 88</title>
+<meta name="description" content="Fotografije sa naših tura po Dunavu iz Marine Lazar: Beograd na vodi, plaže Male vode i Bela stena, zalasci sunca i noćne vožnje. Momenti sa gostima Dunavantura 88." />
+<meta name="keywords" content="galerija Dunav, slike gliser Beograd, Dunavantura fotografije, Bela stena, Male vode, zalazak Beograd" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+
+<link rel="canonical" href="https://dunavantura88.com/galerija" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Dunavantura 88" />
+<meta property="og:locale" content="sr_RS" />
+<meta property="og:title" content="Galerija — Dunav sa vode | Dunavantura 88" />
+<meta property="og:description" content="Fotografije sa naših tura po Dunavu — plaže, zalasci, momenti sa vode." />
+<meta property="og:url" content="https://dunavantura88.com/galerija" />
+<meta property="og:image" content="https://dunavantura88.com/noveslike/hero.jpg" />
+<meta property="og:image:alt" content="Galerija fotografija sa tura Dunavantura 88" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Galerija — Dunavantura 88" />
+<meta name="twitter:description" content="Momenti sa tura po Dunavu — plaže, zalasci, dobra ekipa." />
+<meta name="twitter:image" content="https://dunavantura88.com/noveslike/hero.jpg" />
+
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="/logo.png" />
+<link rel="apple-touch-icon" href="/logo.png" />
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Početna", "item": "https://dunavantura88.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Galerija", "item": "https://dunavantura88.com/galerija" }
+      ]
+    },
+    {
+      "@type": ["CollectionPage", "ImageGallery"],
+      "@id": "https://dunavantura88.com/galerija#webpage",
+      "url": "https://dunavantura88.com/galerija",
+      "name": "Galerija — Dunav sa vode | Dunavantura 88",
+      "inLanguage": "sr-RS",
+      "isPartOf": { "@id": "https://dunavantura88.com/#website" },
+      "about": { "@id": "https://dunavantura88.com/#business" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -16,15 +65,14 @@
 <nav class="nav nav--solid" id="nav">
   <div class="nav__inner">
     <div class="nav__left">
-      <a href="index.html" data-i18n="nav.home">Početna</a>
-      <a href="dozivljaj.html" data-i18n="nav.experience">Doživljaj</a>
-      <a href="ture.html" data-i18n="nav.pricing">Ture & cene</a>
-      <a href="galerija.html" aria-current="page" data-i18n="nav.gallery">Galerija</a>
-      <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+      <a href="/" data-i18n="nav.home">Početna</a>
+      <a href="/dozivljaj" data-i18n="nav.experience">Doživljaj</a>
+      <a href="/ture" data-i18n="nav.pricing">Ture & cene</a>
+      <a href="/galerija" aria-current="page" data-i18n="nav.gallery">Galerija</a>
+      <a href="/kontakt" data-i18n="nav.contact">Kontakt</a>
     </div>
-    <a href="index.html" class="nav__logo" aria-label="Dunavantura">
-      <span class="nav__logo-line">DUNAVANTURA</span>
-      <span class="nav__logo-num">88</span>
+    <a href="/" class="nav__logo" aria-label="Dunavantura 88">
+      <img src="logo.png" alt="Dunavantura 88" class="nav__logo-img" />
     </a>
     <div class="nav__right">
       <div class="lang-switch" role="group" aria-label="Language">
@@ -32,7 +80,7 @@
         <span class="sep"></span>
         <button type="button" data-lang="en">EN</button>
       </div>
-      <a href="kontakt.html" class="nav__cta" data-i18n="cta.reserve">Rezerviši</a>
+      <a href="/kontakt" class="nav__cta" data-i18n="cta.reserve">Rezerviši</a>
       <a href="https://www.instagram.com/dun.avantura88/" class="nav__ig" aria-label="Instagram" target="_blank" rel="noopener">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
       </a>
@@ -46,14 +94,14 @@
 <!-- ============ MOBILE MENU ============ -->
 <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
   <div class="mobile-menu__links">
-    <a href="index.html"><span>01</span> <span data-i18n="nav.home">Početna</span></a>
-    <a href="dozivljaj.html"><span>02</span> <span data-i18n="nav.experience">Doživljaj</span></a>
-    <a href="ture.html"><span>03</span> <span data-i18n="nav.pricing">Ture & cene</span></a>
-    <a href="galerija.html" aria-current="page"><span>04</span> <span data-i18n="nav.gallery">Galerija</span></a>
-    <a href="kontakt.html"><span>05</span> <span data-i18n="nav.contact">Kontakt</span></a>
+    <a href="/"><span>01</span> <span data-i18n="nav.home">Početna</span></a>
+    <a href="/dozivljaj"><span>02</span> <span data-i18n="nav.experience">Doživljaj</span></a>
+    <a href="/ture"><span>03</span> <span data-i18n="nav.pricing">Ture & cene</span></a>
+    <a href="/galerija" aria-current="page"><span>04</span> <span data-i18n="nav.gallery">Galerija</span></a>
+    <a href="/kontakt"><span>05</span> <span data-i18n="nav.contact">Kontakt</span></a>
   </div>
   <div class="mobile-menu__foot">
-    <a href="kontakt.html" class="btn btn--dark"><span data-i18n="cta.reserve_now">Rezerviši termin</span> →</a>
+    <a href="/kontakt" class="btn btn--dark"><span data-i18n="cta.reserve_now">Rezerviši termin</span> →</a>
     <div class="mobile-menu__contact">
       <span data-i18n="footer.marina">Marina Lazar, Višnjička 113D, Beograd</span>
       <a href="tel:+381607377477">060 7377 477</a>
@@ -85,7 +133,7 @@
   <div class="page-hero__veil"></div>
   <div class="page-hero__inner">
     <div class="page-hero__crumbs">
-      <a href="index.html" data-i18n="nav.home">Početna</a>
+      <a href="/" data-i18n="nav.home">Početna</a>
       <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
       <span data-i18n="gallHero.crumb">Galerija</span>
     </div>
@@ -211,7 +259,7 @@
   <p data-i18n="insta.p">Svakodnevne priče, zalasci, ekipe i best-of Dunava.</p>
   <div class="cta-band__actions">
     <a href="https://www.instagram.com/dun.avantura88/" target="_blank" rel="noopener" class="btn btn--dark">@dun.avantura88</a>
-    <a href="kontakt.html" class="btn btn--ghost" data-i18n="cta.reserve_now">Rezerviši termin</a>
+    <a href="/kontakt" class="btn btn--ghost" data-i18n="cta.reserve_now">Rezerviši termin</a>
   </div>
 </section>
 
@@ -219,7 +267,7 @@
 <footer class="foot">
   <div class="foot__inner">
     <div class="foot__brand">
-      <span class="foot__brand-name">DUNAVANTURA</span>
+      <img src="logo.png" alt="Dunavantura 88" class="foot__brand-img" />
       <p data-i18n="footer.about">Privatne vožnje gliserom po Dunavu iz Marine Lazar. Dan koji se pamti — počinje na vodi.</p>
       <div class="foot__socials">
         <a href="https://www.instagram.com/dun.avantura88/" aria-label="Instagram" target="_blank" rel="noopener">
@@ -239,11 +287,11 @@
     <div class="foot__cols">
       <div>
         <h5 data-i18n="footer.site">Sajt</h5>
-        <a href="index.html" data-i18n="nav.home">Početna</a>
-        <a href="dozivljaj.html" data-i18n="nav.experience">Doživljaj</a>
-        <a href="ture.html" data-i18n="nav.pricing">Ture & cene</a>
-        <a href="galerija.html" data-i18n="nav.gallery">Galerija</a>
-        <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+        <a href="/" data-i18n="nav.home">Početna</a>
+        <a href="/dozivljaj" data-i18n="nav.experience">Doživljaj</a>
+        <a href="/ture" data-i18n="nav.pricing">Ture & cene</a>
+        <a href="/galerija" data-i18n="nav.gallery">Galerija</a>
+        <a href="/kontakt" data-i18n="nav.contact">Kontakt</a>
       </div>
       <div>
         <h5 data-i18n="footer.contact">Kontakt</h5>

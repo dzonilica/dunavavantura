@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /_check_
+Disallow: /_qa_
+
+# Blokiraj legacy .html rute — kanonske verzije su bez ekstenzije
+Disallow: /*.html$
+
+Sitemap: https://dunavantura88.com/sitemap.xml
