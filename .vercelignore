@@ -1,0 +1,26 @@
+# Big unused videos from prior versions
+SnapInsta.to_*.mp4
+
+# Unused legacy images not referenced by any HTML
+366x532-Danube-Djerdap-Nature-Autumn-By-*.jpg
+8030-donauerlebnis-rad-schiff-*.webp
+dfe78aa264bd0a12ec1388fede237670.jpg
+images.jpg
+images (1).jpg
+
+# QA/preview artifacts from local dev
+_check_*.png
+_qa_*
+_scroll_test.mjs
+_deploy_payload.json
+
+# Editor / OS / VCS
+.git
+.gitignore
+.vscode
+.claude
+.DS_Store
+Thumbs.db
+
+# Memory folder (assistant scratch)
+memory

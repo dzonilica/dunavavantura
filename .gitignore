@@ -15,3 +15,6 @@ desktop.ini
 
 # Claude Code local memory
 .claude/
+
+# Vercel CLI local project link
+.vercel/
