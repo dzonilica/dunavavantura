@@ -208,12 +208,12 @@ input, textarea, select { font: inherit; color: inherit; }
 }
 .nav__logo-img {
   display: block;
-  height: 44px;
+  height: 60px;
   width: auto;
   transition: height .4s ease;
 }
 .nav.is-scrolled .nav__logo-img,
-.nav.nav--solid .nav__logo-img { height: 36px; }
+.nav.nav--solid .nav__logo-img { height: 48px; }
 
 .nav__right {
   display: flex;
@@ -1924,9 +1924,9 @@ body.menu-open .mobile-menu > *:nth-child(3) { transition-delay: .44s; }
 
 @media (max-width: 480px) {
   :root { --gutter: 18px; }
-  .nav__logo-img { height: 30px; }
+  .nav__logo-img { height: 44px; }
   .nav.is-scrolled .nav__logo-img,
-  .nav.nav--solid .nav__logo-img { height: 26px; }
+  .nav.nav--solid .nav__logo-img { height: 36px; }
   .foot__brand-img { height: 56px; }
   .nav { padding: 10px var(--gutter); }
   .nav.is-scrolled { padding: 8px var(--gutter); }
